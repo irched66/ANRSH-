@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111318">
+<meta name="description" content="الدليل الرقمي التفاعلي للجمعية الوطنية لمتقاعدي سوناطراك ANRSH">
+<title>ANRSH | الدليل الرقمي</title>
+<style>
+:root{--bg:#0b0d12;--panel:#151922;--panel2:#1c222d;--gold:#d8ad58;--gold2:#f2d28b;--ink:#f6f2e9;--muted:#aab2c0;--line:#303846;--red:#d94a50}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#4a3920 0,transparent 34%),radial-gradient(ellipse at 0% 30%,#17283a 0,transparent 36%),var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Arial,sans-serif;min-height:100vh}
+header{position:sticky;top:0;z-index:5;background:#0b0d12eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:14px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:48px;height:48px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:12px;letter-spacing:-1px;background:linear-gradient(145deg,#25202a,#090a0d);box-shadow:0 0 22px #d8ad5820}.brand b{display:block;font-size:16px}.brand small{color:var(--muted)}
+.actions{display:flex;gap:8px;align-items:center}button,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);color:var(--ink);background:var(--panel2);border-radius:10px;padding:9px 12px}button:hover,.card:hover{border-color:var(--gold)}
+main{max-width:1180px;margin:auto;padding:38px 22px 70px}.hero{padding:36px 0 26px;max-width:780px}.eyebrow{color:var(--gold2);font-size:13px;letter-spacing:1px}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.2;margin:14px 0}.hero p{color:var(--muted);font-size:17px;line-height:1.9;margin:0}.gold{color:var(--gold2)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0 30px}.search{flex:1;min-width:230px;background:#171c25;border:1px solid var(--line);border-radius:12px;padding:13px 16px;color:white;outline:none}.search:focus{border-color:var(--gold)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 16px}.sectionhead h2{margin:0;font-size:21px}.sectionhead small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:linear-gradient(145deg,#1a202a,#12161d);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:185px;transition:.2s;display:flex;flex-direction:column;gap:10px}.ico{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#d8ad5818;color:var(--gold2);font-size:22px}.card h3{margin:0;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.card .more{margin-top:auto;color:var(--gold2);font-size:13px}
+.notice{margin-top:24px;border:1px solid #6b5630;background:#d8ad580d;padding:16px 18px;border-radius:14px;color:#e8d7b4;line-height:1.8;font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:13px}
+.panel{display:none;margin-top:18px;padding:22px;border:1px solid var(--gold);background:var(--panel);border-radius:16px;line-height:1.9}.panel.active{display:block}.panel h3{margin-top:0}.tag{font-size:11px;color:var(--gold2);border:1px solid #725b30;border-radius:30px;padding:4px 9px;display:inline-block}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:24px}}@media(max-width:520px){nav{padding:11px 14px}.brand b{font-size:13px}.brand small{font-size:10px}.mark{width:42px;height:42px}.grid{grid-template-columns:1fr}main{padding:24px 15px 50px}.actions button{padding:8px}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand"><div class="mark" aria-label="هوية ANRSH">ANRSH</div><div><b>الجمعية الوطنية لمتقاعدي سوناطراك</b><small>الدليل الرقمي التفاعلي · 2027</small></div></div><div class="actions"><button id="lang" aria-label="تغيير اللغة">العربية</button><button onclick="window.scrollTo({top:0,behavior:'smooth'})">⌂</button></div></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">ANRSH · DIGITAL GUIDE</div><h1>خدماتك ومعلوماتك،<br><span class="gold">في مكان واحد.</span></h1><p>فضاء رقمي مستقل يسهّل على متقاعدي سوناطراك وذوي الحقوق الوصول إلى المراجع والخدمات والعناوين المهمة، بتصفح واضح وسريع ومتوافق مع الهاتف.</p></section>
+<div class="tools"><input class="search" id="search" placeholder="ابحث عن مجلد أو خدمة..." aria-label="البحث"><button onclick="clearSearch()">مسح البحث</button></div>
+<div class="sectionhead"><h2>المجلدات والخدمات</h2><small>اختر المجلد لعرض محتواه</small></div>
+<section class="grid" id="cards">
+<article class="card" data-key="تعاضدية صناعة البترول mip عناوين هواتف خدمات"><div class="ico">✚</div><h3>تعاضدية صناعة البترول MIP</h3><p>دليل مستقل للتعاضدية، فروعها وخدماتها ومعلومات الاتصال التي يتم التحقق منها.</p><span class="more">فتح المجلد ←</span></article>
+<article class="card" data-key="مديرية الشؤون الاجتماعية خدمات سوناطراك مكاتب جهوية عناوين"><div class="ico">⌖</div><h3>مكاتب الشؤون الاجتماعية وخدمات سوناطراك</h3><p>دليل المكاتب الجهوية عبر الوطن، مع العناوين والهواتف والبريد الإلكتروني عند توفر مصدر رسمي.</p><span class="more">فتح المجلد ←</span></article>
+<article class="card" data-key="أرقام النجدة الدرك الوطني الشرطة الحماية المدنية طوارئ"><div class="ico">☎</div><h3>أرقام النجدة والطوارئ</h3><p>الدرك الوطني، الشرطة، والحماية المدنية؛ وصول سريع إلى بيانات النجدة الرسمية.</p><span class="more">فتح المجلد ←</span></article>
+<article class="card" data-key="أرشيف الجمعية الوطنية لمتقاعدي سوناطراك تاريخ صور بيانات"><div class="ico">▤</div><h3>أرشيف الجمعية ANRSH</h3><p>ذاكرة الجمعية، محطاتها، أنشطتها وبياناتها ووثائقها المعتمدة.</p><span class="more">فتح المجلد ←</span></article>
+<article class="card" data-key="ذاكرة سوناطراك تاريخ المؤسسة المحروقات"><div class="ico">⌁</div><h3>ذاكرة سوناطراك</h3><p>مساحة توثيقية لتاريخ المؤسسة وقطاع المحروقات ومحطاتهما، بمراجع قابلة للتحقق.</p><span class="more">فتح المجلد ←</span></article>
+<article class="card" data-key="دليل المتقاعد حقوق خدمات توجيه"><div class="ico">◇</div><h3>دليل المتقاعد وذوي الحقوق</h3><p>معلومات إرشادية مرتبة حول الخدمات والجهات ذات الصلة، دون أن يحل الدليل محل الجهات الرسمية.</p><span class="more">فتح المجلد ←</span></article>
+</section>
+<section class="panel" id="panel" aria-live="polite"><span class="tag">مجلد مستقل</span><h3 id="panelTitle"></h3><p id="panelText"></p><p><b>حالة المحتوى:</b> سيُدرج هنا فقط ما يتم التثبت من مصدره الرسمي. لن تُعرض أرقام أو عناوين غير مؤكدة.</p><button onclick="closePanel()">العودة إلى المجلدات</button></section>
+<div class="notice"><b>التزام الدقة:</b> هذا الدليل فضاء توجيهي للجمعية. لا تُنشر أرقام الهواتف أو العناوين أو الشعارات التابعة للهيئات الأخرى إلا بعد التحقق من مصدر رسمي. ولا يُعد هذا المشروع جزءاً من مجلة ANRSH PRESSE.</div>
+</main>
+<footer>© 2027 · الجمعية الوطنية لمتقاعدي سوناطراك (ANRSH) · الدليل الرقمي المستقل</footer>
+<script>
+const titles=['تعاضدية صناعة البترول MIP','مكاتب الشؤون الاجتماعية وخدمات سوناطراك','أرقام النجدة والطوارئ','أرشيف الجمعية ANRSH','ذاكرة سوناطراك','دليل المتقاعد وذوي الحقوق'];
+const texts=['ملف مستقل لخدمات التعاضدية وفروعها وطرق الاتصال الرسمية.','دليل المكاتب الجهوية التابعة لمديرية الشؤون الاجتماعية وخدمات سوناطراك.','قائمة منظمة لجهات النجدة الرسمية، مع روابط الاتصال السريع بعد توثيق الأرقام.','أرشيف منظم للوثائق والأنشطة والمحطات التاريخية للجمعية.','مكتبة توثيقية لتاريخ سوناطراك وقطاع المحروقات.','معلومات إرشادية للمتقاعدين وذوي الحقوق والخدمات ذات الصلة.'];
+document.querySelectorAll('.card').forEach((c,i)=>c.addEventListener('click',()=>{document.getElementById('panelTitle').textContent=titles[i];document.getElementById('panelText').textContent=texts[i];document.getElementById('panel').classList.add('active');document.getElementById('panel').scrollIntoView({behavior:'smooth',block:'center'})}));
+function closePanel(){document.getElementById('panel').classList.remove('active')}
+function clearSearch(){document.getElementById('search').value='';filterCards('')}
+function filterCards(q){document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.key.includes(q.toLowerCase())||!q?'flex':'none')}
+document.getElementById('search').addEventListener('input',e=>filterCards(e.target.value.trim().toLowerCase()));
+const langBtn=document.getElementById('lang');langBtn.addEventListener('click',()=>{const ar=document.documentElement.lang==='ar';document.documentElement.lang=ar?'fr':'ar';document.documentElement.dir=ar?'ltr':'rtl';langBtn.textContent=ar?'Français':'العربية';document.querySelector('.hero h1').innerHTML=ar?'Vos services et informations,<br><span class="gold">en un seul endroit.</span>':'خدماتك ومعلوماتك،<br><span class="gold">في مكان واحد.</span>';document.querySelector('.hero p').textContent=ar?'Un espace numérique indépendant pour faciliter l’accès aux services, références et contacts utiles aux retraités de Sonatrach et à leurs ayants droit.':'فضاء رقمي مستقل يسهّل على متقاعدي سوناطراك وذوي الحقوق الوصول إلى المراجع والخدمات والعناوين المهمة، بتصفح واضح وسريع ومتوافق مع الهاتف.';});
+</script>
+</body></html>
